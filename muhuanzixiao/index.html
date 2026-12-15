@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>母欢子孝_家庭亲情陪伴_孝亲敬老温情社区</title>
+<meta name="description" content="母欢子孝是专注家庭亲情陪伴的中文温情社区，提供孝亲敬老故事、居家照护经验、陪伴日程与节气团圆活动，让母爱与孝心在日常里被看见。">
+<meta name="keywords" content="母欢子孝,家庭亲情陪伴,孝亲敬老,居家照护,团圆活动">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta property="og:title" content="母欢子孝｜让母爱与孝心被看见">
+<meta property="og:description" content="专注家庭亲情陪伴的中文温情社区，记录孝亲敬老故事、居家照护经验与节气团圆活动。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-2:#2f9c94;
+  --brand-soft:#e4f2f0;
+  --accent:#c8553d;
+  --accent-soft:#fbe9e3;
+  --ink:#1d2b2a;
+  --ink-2:#3f5250;
+  --muted:#6b7f7c;
+  --line:#d8e3e1;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,111,107,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{font-size:1.3rem;font-weight:800;letter-spacing:.06em;color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap}
+.logo .dot{width:.65rem;height:.65rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.nav a{display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;font-weight:600}
+.nav a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav a:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.nav-toggle{display:none;margin-left:auto;background:var(--brand);color:#fff;border:none;border-radius:10px;padding:.45rem .8rem}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--brand) 0%,#164e4b 55%,#0f3b39 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 22%,rgba(255,255,255,.16),transparent 55%);pointer-events:none}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:4.5rem 0 4rem;position:relative;z-index:1}
+.hero h1{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.02em}
+.hero h1 span{color:#ffd9a0}
+.hero p.lead{font-size:1.05rem;color:#d9f0ee;max-width:34em;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:999px;font-weight:700;border:1.5px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-primary{background:#ffd9a0;color:#123c39}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.25)}
+.hero-figure figcaption{background:rgba(15,59,57,.85);font-size:.85rem;padding:.6rem .9rem;color:#cfe9e7}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.22)}
+.hero-stats div strong{display:block;font-size:1.55rem;color:#ffd9a0;line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:#cfe4e2}
+
+/* sections */
+section{padding:4rem 0}
+.section-head{max-width:46em;margin-bottom:2.2rem}
+.section-head h2{font-size:clamp(1.5rem,2.8vw,2.05rem);margin:0 0 .7rem;line-height:1.35}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.16em;color:var(--brand-2);margin-bottom:.5rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card-img{aspect-ratio:16/10;object-fit:cover;width:100%;background:var(--brand-soft)}
+.card-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{margin:0;font-size:1.09rem;line-height:1.45}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand-soft);padding:.2rem .6rem;border-radius:999px}
+.dot-accent{color:var(--accent)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{background:#fff;border:1.5px solid var(--line);color:var(--ink-2);padding:.45rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;transition:all .16s ease}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.5rem}
+.search-box input{border:1.5px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-size:.9rem;min-width:12rem;color:var(--ink)}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px var(--brand-soft)}
+.search-box button{background:var(--brand);color:#fff;border:none;border-radius:10px;padding:.5rem 1rem;font-weight:700}
+.empty-note{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center}
+.empty-note.show{display:block}
+
+/* story list */
+.story{display:grid;grid-template-columns:240px 1fr;gap:1.3rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;margin-bottom:1.1rem;transition:transform .2s ease,box-shadow .2s ease}
+.story:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.story img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.story h3{margin:.2rem 0 .45rem;font-size:1.15rem}
+.story p{margin:0 0 .8rem;color:var(--ink-2);font-size:.95rem}
+.story-meta{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;font-size:.85rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem}
+.act{background:var(--brand-soft);color:var(--brand);border:1px solid transparent;border-radius:999px;padding:.32rem .8rem;font-size:.82rem;font-weight:700;transition:all .16s ease}
+.act:hover{background:#d3ebe8}
+.act.saved{background:var(--accent-soft);color:var(--accent)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;background:none;border:none;text-align:left;padding:1rem 1.2rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:1rem}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .2s ease}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1.1rem}
+
+/* CTA */
+.cta{background:linear-gradient(135deg,var(--brand) 0%,#16504d 100%);color:#fff;border-radius:22px;padding:2.6rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.cta h2{margin:0 0 .8rem;font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.cta p{color:#d5eeee;margin:0 0 1.3rem}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta-form input{flex:1;min-width:10rem;border:none;border-radius:10px;padding:.7rem .9rem;font-size:.95rem}
+.cta-form input:focus{outline:3px solid #ffd9a0}
+.cta-form button{background:#ffd9a0;color:#123c39;border:none;border-radius:10px;padding:.7rem 1.3rem;font-weight:800}
+.form-note{font-size:.82rem;color:#bfe0dd;margin-top:.7rem;display:block}
+
+/* footer */
+footer{background:#0f2f2d;color:#c4d9d7;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer li{margin-bottom:.45rem}
+footer a{color:#c4d9d7}
+footer a:hover{color:#ffd9a0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#9db8b6}
+
+/* toast + back to top */
+.toast{position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:80}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:none;font-size:1.15rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:70}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:focus-visible{outline:3px solid #ffd9a0;outline-offset:2px}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(15,47,45,.6);display:none;align-items:center;justify-content:center;padding:1rem;z-index:90}
+.modal.show{display:flex}
+.modal-inner{background:#fff;border-radius:18px;padding:1.6rem;max-width:520px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.modal-inner h3{margin:0 0 .7rem;font-size:1.15rem}
+.modal-inner p{color:var(--ink-2);font-size:.95rem}
+.modal-close{margin-top:1.2rem;background:var(--brand);color:#fff;border:none;border-radius:10px;padding:.55rem 1.2rem;font-weight:700}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr;padding:2rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{width:100%;order:3}
+  .nav ul{display:none;flex-direction:column;gap:0;border-top:1px solid var(--line);padding:.5rem 0}
+  .nav ul.open{display:flex}
+  .nav a{padding:.7rem .6rem}
+  .header-inner{flex-wrap:wrap;padding:.6rem 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .story{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  section{padding:2.8rem 0}
+  .hero-stats{gap:1.2rem}
+  html{font-size:15px}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .logo{font-size:1.15rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="母欢子孝 首页"><span class="dot" aria-hidden="true"></span>母欢子孝</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#stories">亲情故事</a></li>
+        <li><a href="#guide">孝亲指南</a></li>
+        <li><a href="#calendar">节气团圆</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">家庭亲情陪伴 · 孝亲敬老</span>
+        <h1>母欢子孝，是把<span>日子过成团圆</span></h1>
+        <p class="lead">母欢子孝关注每一个家庭里最柔软的部分：母亲的笑容，孩子的回应。我们用真实的故事、可落地的照护方法和一年四季的团圆活动，让孝心不只停在节日，让陪伴成为可以坚持的日常。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">读亲情故事</a>
+          <a class="btn btn-ghost" href="#guide">获取孝亲指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1860+</strong><span>篇署名亲情记录</span></div>
+          <div><strong>420</strong><span>场社区团圆活动</span></div>
+          <div><strong>76</strong><span>个城市互助小组</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1000&q=70" alt="母亲与子女在客厅沙发上一起翻看老相册，桌上摆着热茶，表现母欢子孝的家庭亲情陪伴场景" loading="eager" width="1000" height="667">
+        <figcaption>每周一次的家庭相册时间，是许多母欢子孝成员坚持最久的小习惯。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">母欢子孝是谁</span>
+        <h2>一个把孝亲敬老做得更细、更长久的亲情陪伴社区</h2>
+        <p>母欢子孝不是节日临近才想起的提醒，而是一套持续运转的陪伴机制。我们相信，母亲的欢心来自被需要，孩子的孝顺来自有方法。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=800&q=70" alt="母亲在厨房包饺子，成年子女在旁边递面皮，展现母欢子孝的日常厨房协作" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">生活现场</span>
+            <h3>厨房里的母欢子孝</h3>
+            <p>一起完成一顿饭，比买任何礼物都更容易打开话题。我们把厨房协作设计成可复制的家庭仪式，让母亲重新成为被依赖的那个人。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1447452001602-7090c7ab2db3?auto=format&fit=crop&w=800&q=70" alt="子女陪同年迈母亲在公园慢走，阳光透过树叶，呼应孝亲敬老主题" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">健康照护</span>
+            <h3>慢走计划与孝亲敬老</h3>
+            <p>每天二十分钟的同行，既能记录母亲的步态变化，也能积累真实交流。我们提供可打印的慢走记录卡与适老步频建议。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=70" alt="母女在餐桌前视频通话，屏幕另一端的家人参与家庭亲情陪伴讨论" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">跨城陪伴</span>
+            <h3>异地也能母欢子孝</h3>
+            <p>把问候变成有内容的通话，把思念变成可寄到的物件。跨城家庭最需要的不是长时间视频，而是稳定、具体、彼此有回应的节奏。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">真实记录</span>
+        <h2>亲情故事：那些让母亲笑起来、孩子走回来的瞬间</h2>
+        <p>以下内容来自母欢子孝成员的授权分享。你可以按主题筛选，或直接搜索关键词，找到与你处境最接近的那一篇。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="故事主题筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="daily" aria-pressed="false">日常陪伴</button>
+        <button class="chip" type="button" data-filter="health" aria-pressed="false">健康照护</button>
+        <button class="chip" type="button" data-filter="far" aria-pressed="false">异地家庭</button>
+        <button class="chip" type="button" data-filter="festival" aria-pressed="false">节日团圆</button>
+        <div class="search-box">
+          <label for="storySearch" class="skip">搜索亲情故事</label>
+          <input id="storySearch" type="search" placeholder="搜索故事关键词">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div id="storyList">
+        <article class="story" data-cat="daily" data-keywords="厨房 饺子 母亲 日常 陪伴">
+          <img src="https://images.unsplash.com/photo-1517244683847-7456b63c5969?auto=format&fit=crop&w=600&q=70" alt="母亲与儿子在厨房一起包饺子的日常陪伴画面" loading="lazy" width="600" height="450">
+          <div>
+            <span class="tag">日常陪伴</span>
+            <h3>一周一次的面案：母亲的手艺终于有人学</h3>
+            <p>三十七岁的林先生说，母亲退休后最明显的失落，是没人再吃她做的面食。母欢子孝的厨房协作建议让他决定每周六上午回老屋。从和面到擀皮，母亲不断纠正他的手法，话比过去半年加起来都多。三个月后，他把母亲的配方整理成一张塑封卡片，挂在老厨房门后。</p>
+            <div class="story-meta"><span>作者：林岳</span><span>·</span><span>阅读 4.2 万</span></div>
+            <div class="actions">
+              <button class="act" type="button" data-like data-count="128">点赞 128</button>
+              <button class="act" type="button" data-save>收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="health" data-keywords="追剧 复诊 用药 提醒 母亲 健康">
+          <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=600&q=70" alt="女儿陪年迈母亲整理药盒并记录复诊时间的健康照护场景" loading="lazy" width="600" height="450">
+          <div>
+            <span class="tag">健康照护</span>
+            <h3>把“记得吃药”换成“我们一起记”</h3>
+            <p>母亲不肯用手机提醒，女儿就手写了一本大字的用药日历，贴在冰箱侧面，每完成一次就由母亲自己打勾。母欢子孝的照护小组还建议把复诊日与母亲喜欢的电视节目排在同一天，减少她的抵触。半年下来，漏服次数从每周三次降到零，母女之间也少了因为吃药而起的争执。</p>
+            <div class="story-meta"><span>作者：周禾</span><span>·</span><span>阅读 3.6 万</span></div>
+            <div class="actions">
+              <button class="act" type="button" data-like data-count="96">点赞 96</button>
+              <button class="act" type="button" data-save>收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="far" data-keywords="异地 视频 通话 母亲 快递 陪伴">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=70" alt="在外地工作的子女通过视频通话向母亲展示当天饭菜的异地陪伴画面" loading="lazy" width="600" height="450">
+          <div>
+            <span class="tag">异地家庭</span>
+            <h3>把“吃饭了吗”换成“今天这道菜怎么做”</h3>
+            <p>在深圳工作的阿妍发现，问母亲“吃饭了吗”永远只得到两个字回答。她开始把单位的晚饭拍给母亲，请她点评，再按母亲教的方法复刻一道家乡菜。母欢子孝的异地建议把这种交换固定在工作日晚上七点半，时长控制在十五分钟以内。母亲为了解释步骤，第一次主动学会了发语音和拍照。</p>
+            <div class="story-meta"><span>作者：阿妍</span><span>·</span><span>阅读 5.1 万</span></div>
+            <div class="actions">
+              <button class="act" type="button" data-like data-count="154">点赞 154</button>
+              <button class="act" type="button" data-save>收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="festival" data-keywords="冬至 团圆 抄手 合影 节日">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=70" alt="冬至家庭团圆餐桌上热气腾腾的抄手与家人围坐的合影" loading="lazy" width="600" height="450">
+          <div>
+            <span class="tag">节日团圆</span>
+            <h3>冬至不摆宴席，只做母亲爱吃的一碗抄手</h3>
+            <p>往年冬至，陈家总要摆一大桌，母亲忙到最后才上桌。今年孩子们先排分工表：谁买肉馅、谁和面、谁负责让母亲坐着。母欢子孝的节气团圆清单提醒，节日的意义是让长辈休息，而不是让她再忙一场。那张围着餐桌的合影，后来被母亲夹进了随身带的小相册。</p>
+            <div class="story-meta"><span>作者：陈默</span><span>·</span><span>阅读 2.9 万</span></div>
+            <div class="actions">
+              <button class="act" type="button" data-like data-count="112">点赞 112</button>
+              <button class="act" type="button" data-save>收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="daily" data-keywords="散步 电话 回忆 母亲 老照片">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=70" alt="子女陪母亲在小区步道上慢走并听她讲年轻时的故事" loading="lazy" width="600" height="450">
+          <div>
+            <span class="tag">日常陪伴</span>
+            <h3>步道上的十五分钟，成了母亲的“回忆频道”</h3>
+            <p>小莫和母亲的家相隔两站地铁，他固定周三晚饭后陪走二十分钟。母欢子孝建议步行时不谈工作、不谈成绩，只问一个好答的问题，比如“您年轻时用什么方法攒钱”。母亲从最初的敷衍，到后来提前在楼下等。散步结束时，他会把听到的片段记在手机备忘录，年底打印成一本小册子。</p>
+            <div class="story-meta"><span>作者：小莫</span><span>·</span><span>阅读 3.3 万</span></div>
+            <div class="actions">
+              <button class="act" type="button" data-like data-count="87">点赞 87</button>
+              <button class="act" type="button" data-save>收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="health" data-keywords="跌倒 居家 改造 扶手 母亲 安全">
+          <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=600&q=70" alt="为母亲家浴室加装安全扶手与防滑垫的居家适老改造细节" loading="lazy" width="600" height="450">
+          <div>
+            <span class="tag">健康照护</span>
+            <h3>一次跌倒之后的居家适老改造清单</h3>
+            <p>母亲在浴室滑倒后，家里人才意识到地面没有防滑处理、夜间照明不足。按照母欢子孝的居家检查表，他们把夜灯换成感应式、马桶边加装扶手、把常用物品移到腰线高度。改造花费并不高，却让母亲重新敢一个人洗澡。作者在文末提醒，适老改造要顺着长辈的生活习惯做，而不是一味添置设备。</p>
+            <div class="story-meta"><span>作者：秦风</span><span>·</span><span>阅读 6.4 万</span></div>
+            <div class="actions">
+              <button class="act" type="button" data-like data-count="203">点赞 203</button>
+              <button class="act" type="button" data-save>收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配到的亲情故事，试试更短的关键词，或者切换到“全部”主题。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">孝亲敬老指南</span>
+        <h2>把孝心拆成可执行的动作：照护、沟通、团圆三步走</h2>
+        <p>母欢子孝整理的经验都遵循一个原则：先降低长辈的负担，再增加彼此的交流。下面的方法可以直接套用。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=70" alt="志愿者与社区老人围坐交谈，记录家庭关系变化的社区互助场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">第一步 · 照护</span>
+            <h3>居家检查从三个高频空间开始</h3>
+            <p>浴室防滑、卧室夜间照明、厨房取物高度，是长辈意外最容易发生的三个空间。用一张纸列出检查项，陪母亲走一遍，让她决定先改哪一项，比直接替她动手更容易被接受。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1508240103346-2e0b39b52f2b?auto=format&fit=crop&w=800&q=70" alt="子女把家庭相聚时刻打印成相册供母亲随时翻看" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">第二步 · 沟通</span>
+            <h3>问题要具体，时长要可控</h3>
+            <p>把“最近还好吗”换成“楼下新开的水果店您去过吗”，母亲更容易接话。异地通话控制在十五分钟内，结束前约好下一次时间，让陪伴变成可预期的节奏。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=70" alt="家庭成员在厨房一起准备节日餐食的团圆活动画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">第三步 · 团圆</span>
+            <h3>节日分工比节日菜单更重要</h3>
+            <p>提前一周排好采购、备菜、收拾三张清单，把需要坐着的活留给母亲。团圆的目标是让长辈被围绕，而不是被消耗。照片与录音是节后最好的延续。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="calendar">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">节气团圆</span>
+        <h2>一年四时的母欢子孝行动日历</h2>
+        <p>节气是中国人天然的团聚理由。母欢子孝把重要节点整理成可执行的小行动，不铺张、不赶场，只求真实到场。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1512632578888-169bbbc64f33?auto=format&fit=crop&w=900&q=70" alt="春天家庭阳台上一起晒被子与母亲聊家常的春季团圆场景" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag">春 · 立春至清明</span>
+            <h3>晒被子的下午</h3>
+            <p>选一个晴天替母亲把被子搬到阳台，顺便把老藤椅擦干净。这个动作不需要技巧，却能让母亲重新拥有一个属于她的角落。母欢子孝建议，这一季至少完成两次“不说话也没关系”的陪伴。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1502301103665-0b95cc738daf?auto=format&fit=crop&w=900&q=70" alt="盛夏傍晚家庭成员陪母亲在院子里乘凉散步的陪伴场景" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag">夏 · 立夏至大暑</span>
+            <h3>晚风里的家庭散步</h3>
+            <p>避开正午高温，把陪伴挪到傍晚七点之后。带上水杯与折叠凳，路线固定、强度温和。孝亲敬老在这里的重点不是锻炼，而是让母亲觉得有人愿意等她走完这段路。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=70" alt="秋天厨房里为一家人准备热汤的家常饭食场景" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag">秋 · 立秋至霜降</span>
+            <h3>第一锅热汤</h3>
+            <p>入秋后贴秋膘不是多吃，而是吃得暖。让母亲教一道她拿手的汤，孩子负责焯水与看火。母欢子孝的团圆建议是：这次由母亲指挥，子女动手，锅铲交出去，话语权还给她。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=900&q=70" alt="冬日客厅暖气旁母子一起查看家庭相册的团圆画面" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="tag">冬 · 立冬至大寒</span>
+            <h3>相册与冬至抄手</h3>
+            <p>冬天适合讲过去。找一本旧相册坐在母亲身边，请她指出每一张照片里的人和事。节日当天只做一样她爱吃的食物，把剩下的时间留给她说话。母欢子孝相信，这些碎片连起来，就是家庭最稳的底色。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于母欢子孝与孝亲陪伴的常见疑问</h2>
+        <p>这些是社区里被问得最多的问题，点击标题即可展开查看解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">母亲总说“不用管我”，怎样开始陪伴？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a" role="region">从不需要她配合的小事开始，比如替她把常用药按日期分装、把阳台的旧花盆换个位置。母欢子孝的经验是，先让长辈感受到“你在，事情变轻了”，再提出散步、聊天等需要她参与的邀请，接受度会明显提高。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">异地家庭怎样做到稳定的亲情陪伴？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a" role="region">固定频率比单次长谈有效。建议每周两次通话，每次十五分钟，内容围绕当天的饭菜、天气或邻里小事。可以同时寄一些小件，比如季节衣物、手写便条，让虚拟联系有实物落点。孝亲敬重的关键在于持续，而不是一次性的补偿。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">家庭照护意见不一致怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a" role="region">先统一事实，再统一动作。把长辈的用药、复诊、起居问题列成清单，由照护最多的人执笔，其余成员补充。母欢子孝推荐设一个家庭共享文档，每月更新一次，争执会从“你不懂”转为“这周由谁负责”。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">节日团圆一定要摆大桌菜吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a" role="region">不必。团圆的质量取决于长辈是否被照顾到，而不是菜的数量。选择一道母亲最拿手或最想吃的菜，把烹饪交给子女，把品尝与点评留给她，往往比宴席更让人放松，也更符合孝亲敬老的本意。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把母欢子孝带回家</h2>
+          <p>留下邮箱，我们每月寄出一封《亲情陪伴实践信》，包含一份居家检查表、一个沟通提问模板，以及本期成员故事。你可以随时退出，不打扰。</p>
+          <span class="form-note" id="formNote">我们只用于发送内容更新，不做任何营销转售。</span>
+        </div>
+        <form class="cta-form" id="subscribeForm" novalidate>
+          <label class="skip" for="email">邮箱地址</label>
+          <input id="email" type="email" placeholder="你的邮箱地址" required>
+          <button type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div>
+      <h3>母欢子孝</h3>
+      <p style="font-size:.9rem;max-width:26em">专注家庭亲情陪伴的中文温情社区，记录孝亲敬老故事，提供居家照护经验与节气团圆活动，让母亲的欢笑与子女的回应彼此连接。</p>
+    </div>
+    <div>
+      <h3>栏目</h3>
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#stories">亲情故事</a></li>
+        <li><a href="#guide">孝亲指南</a></li>
+        <li><a href="#calendar">节气团圆</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>支持</h3>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">订阅信件</a></li>
+        <li><a href="#stories">投稿入口</a></li>
+        <li><a href="#top">回到首页</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>参与</h3>
+      <ul>
+        <li>社区互助小组</li>
+        <li>居家照护交流</li>
+        <li>节气团圆活动</li>
+        <li>亲情故事征集</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 母欢子孝 · 家庭亲情陪伴与孝亲敬老社区</span>
+    <span>更新于 2026 年 12 月</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="modal-close" type="button" id="modalClose">好的</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var toggle=document.querySelector('.nav-toggle');
+  var navUl=document.querySelector('#mainNav ul');
+  toggle.addEventListener('click',function(){
+    var open=navUl.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navUl.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navUl.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* story filter + search */
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var stories=[].slice.call(document.querySelectorAll('.story'));
+  var emptyNote=document.getElementById('emptyNote');
+  var searchInput=document.getElementById('storySearch');
+  var searchBtn=document.getElementById('searchBtn');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    stories.forEach(function(s){
+      var catOk=currentFilter==='all'||s.dataset.cat===currentFilter;
+      var text=(s.textContent+' '+s.dataset.keywords).toLowerCase();
+      var qOk=!q||text.indexOf(q)>-1;
+      var ok=catOk&&qOk;
+      s.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyNote.classList.toggle('show',shown===0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      currentFilter=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+
+  /* like / save / copy */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  function openModal(t,msg){modalTitle.textContent=t;modalText.textContent=msg;modal.classList.add('show');}
+  document.getElementById('modalClose').addEventListener('click',function(){modal.classList.remove('show');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('show');});
+
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.count,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent='点赞 '+base;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        btn.textContent='点赞 '+(base+1);
+        showToast('感谢你的点赞');
+      }
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        var tmp=document.createElement('textarea');
+        tmp.value=url;document.body.appendChild(tmp);tmp.select();
+        try{document.execCommand('copy');showToast('链接已复制');}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(tmp);
+      }
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* subscribe form */
+  var form=document.getElementById('subscribeForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('email').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      openModal('订阅信息有误','请输入有效的邮箱地址，我们会用它为你发送每月《亲情陪伴实践信》。');
+      return;
+    }
+    openModal('订阅成功','感谢加入母欢子孝。下一封《亲情陪伴实践信》将在本月末寄出，内容包括居家检查表与沟通提问模板。');
+    form.reset();
+  });
+
+  /* back to top */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"母欢子孝",
+  "url":"https://muhaunzixiao.example/",
+  "description":"母欢子孝是专注家庭亲情陪伴的中文温情社区，提供孝亲敬老故事、居家照护经验、陪伴日程与节气团圆活动。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"母欢子孝"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://muhaunzixiao.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
